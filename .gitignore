@@ -1,0 +1,10 @@
+# Generated crawl index
+index.json
+
+# Local-only blog draft — not for publication in the repo
+blog-update-draft.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/

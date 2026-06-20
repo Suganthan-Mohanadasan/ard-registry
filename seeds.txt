@@ -1,0 +1,19 @@
+# Seed domains for the mini ARD registry crawler.
+# One host per line. Lines starting with # are ignored.
+
+# Live catalogs (should index entries):
+suganthan.com
+huggingface-hf-discover.hf.space
+
+# Launch contributors — testing whether they've actually deployed a public
+# catalog on their apex yet (as of June 2026, they have not):
+google.com
+microsoft.com
+github.com
+nvidia.com
+salesforce.com
+databricks.com
+snowflake.com
+servicenow.com
+godaddy.com
+cisco.com
