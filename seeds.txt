@@ -4,6 +4,7 @@
 # Live catalogs (should index entries):
 suganthan.com
 huggingface-hf-discover.hf.space
+agentcatalog.com
 
 # Launch contributors — testing whether they've actually deployed a public
 # catalog on their apex yet (as of June 2026, they have not):
